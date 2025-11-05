@@ -1,0 +1,56 @@
+main{
+    display: grid;
+    grid-template-columns: 98%;
+    grid-template-rows: 250px 58px 400px 900px;
+    gap: 24px 24px;
+    justify-content: center;
+    background-color: black;
+}
+.promNews, .marcas, .productBox, .mercado{
+    border-radius: 12px;
+}
+.promNews{
+    grid-row: 1/2;
+    margin-top: 24px;
+    background-color: aliceblue;
+}
+.marcas{
+    grid-row: 2/3;
+    background-color: aliceblue;
+}
+.productBox{
+    grid-row: 3/4;
+    display: grid;
+    grid-template-columns: repeat(4/ 25%);
+    grid-template-rows: repeat(2/ 50%);
+    gap: 24px 24px;
+}
+.mercado{
+    grid-row: 4/5;
+    background-color: aliceblue;
+}
+.product1, .product2, .product3, .product4, .product5{
+    border-radius: 12px;
+    background-color: aliceblue;
+}
+
+.product1{
+    grid-column: 1/2;
+    grid-row: 1/ span 2;
+}
+.product2{
+    grid-column: 2/3;
+    grid-row: 1/ 2; 
+}
+.product3{
+    grid-column: 3/4;
+    grid-row: 1/ 2; 
+}
+.product4{
+    grid-column: 2/4;
+    grid-row: 2/ 3;  
+}
+.product5{
+    grid-column: 4/5;
+    grid-row: 1/ span 2; 
+}

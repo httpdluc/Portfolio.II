@@ -1,0 +1,101 @@
+:root{
+    --border-color: #868686;
+    --hover-color:#00a000;
+    --back-botton:#003800;
+}
+.headerBox{
+    padding-top: 24px;
+    display: grid;
+    grid-template-columns:1fr 6fr 1fr;
+    grid-template-rows: 42px;
+    gap: 24px 24px;
+    background-color: black;
+}
+.logoBox{
+    justify-self: center;
+    align-self: center;
+}
+.logo{
+    width: 42px;
+    height: 42px;
+}
+
+.navBox{
+    grid-column: 2/ 3;
+    grid-row: 1fr;
+    align-self: center;
+}
+.navBox *{
+    text-decoration: none;
+    list-style: none
+}
+.listBox{
+    display: flex;
+    justify-content: space-around;
+}
+
+.listInternal .dropdown{
+    display: none;
+    position: absolute;
+    padding: 24px;
+}
+
+.categoryTitle{
+    font-size: 16px;
+    color: var(--hover-color);
+    padding-bottom: 12px;
+}
+
+.buttonBox{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cart, .login{
+    width: 82px;
+    height: 70px;
+    background-color: var(--hover-color);
+    border-radius: 24px;
+    border-style:none ;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.cart:hover, .login:hover{
+    border-style: double;
+    background-color: var(--back-botton);
+    border-color: var(--border-color);
+}
+
+.listInternal {
+    position: relative;
+}
+
+.dropdown *:hover:not(.categoryTitle) {
+    color: red;
+}
+ 
+
+.listInternal:hover .dropdown {
+    display: block;
+    width: 200px;
+    height: auto;
+    background-color: #36363677;
+    justify-content: space-evenly;
+    font-size: 12px;
+}
+
+.listInternal:hover .dropdown:nth-of-type(1) {
+    left: 0;
+}
+
+.listInternal:hover .dropdown:nth-of-type(2) {
+    left: 200px;
+}
+
+.listInternal:hover .dropdown:nth-of-type(3) {
+    left: 400px;
+}
+login{
+    background-color: aqua;
+}
